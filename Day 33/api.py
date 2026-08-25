@@ -1,0 +1,6 @@
+'''API stands for Application Programming Interface, which is a set of rules and protocols that allows different software applications to communicate with each other.  It acts as an intermediary or "messenger" that enables one program to request data or functionality from another without needing to understand the underlying internal details of how that system works. '''
+import requests # this is a library that allows us to send HTTP requests in Python. We can use it to interact with APIs and retrieve data from the internet.
+response = requests.get("http://api.open-notify.org/iss-now.json") # This line sends a GET request to the specified URL, which is an API endpoint that provides the current location of the International Space Station (ISS). The response from the server is stored in the variable 'response'.
+print(response.status_code)
+data = response.json() # This line converts the response from the server, which is in JSON format, into a Python dictionary. The resulting dictionary is stored in the variable 'data'.
+print(data) # This line prints the contents of the 'data' variable, which contains the

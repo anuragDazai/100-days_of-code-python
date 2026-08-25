@@ -1,0 +1,373 @@
+<!-- ===========================================================
+                    CSS SELECTORS - COMPLETE NOTES
+=========================================================== -->
+
+<!--
+What is a Selector?
+
+A selector is used to target HTML elements so CSS can style them.
+
+Syntax:
+
+selector {
+    property: value;
+}
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Selectors Notes</title>
+
+    <style>
+
+    /*===========================================================
+        1. Universal Selector (*)
+    ===========================================================*/
+
+    /*
+    Selects EVERYTHING.
+    */
+
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+
+    /*===========================================================
+        2. Element Selector
+    ===========================================================*/
+
+    /*
+    Selects every element of the same type.
+    */
+
+    h1{
+        color:red;
+    }
+
+    p{
+        color:blue;
+    }
+
+
+    /*===========================================================
+        3. Class Selector (.classname)
+    ===========================================================*/
+
+    /*
+    Used for multiple elements.
+
+    Starts with "."
+    */
+
+    .box{
+        background:lightblue;
+    }
+
+    .text{
+        color:green;
+    }
+
+
+    /*===========================================================
+        4. ID Selector (#id)
+    ===========================================================*/
+
+    /*
+    Used for ONE unique element.
+
+    Starts with "#"
+    */
+
+    #title{
+        color:purple;
+    }
+
+
+    /*===========================================================
+        5. Group Selector
+    ===========================================================*/
+
+    /*
+    Style multiple selectors together.
+    */
+
+    h2,p,button{
+        font-family:Arial;
+    }
+
+
+    /*===========================================================
+        6. Descendant Selector (space)
+    ===========================================================*/
+
+    /*
+    Selects ALL matching elements inside another.
+
+    parent child
+    */
+
+    .container p{
+        color:orange;
+    }
+
+
+    /*===========================================================
+        7. Child Selector (>)
+    ===========================================================*/
+
+    /*
+    Selects ONLY direct children.
+    */
+
+    .container > p{
+        color:red;
+    }
+
+
+    /*===========================================================
+        8. Adjacent Sibling (+)
+    ===========================================================*/
+
+    /*
+    Selects the NEXT sibling only.
+    */
+
+    h2 + p{
+        color:brown;
+    }
+
+
+    /*===========================================================
+        9. General Sibling (~)
+    ===========================================================*/
+
+    /*
+    Selects ALL siblings after it.
+    */
+
+    h2 ~ p{
+        color:darkgreen;
+    }
+
+
+    /*===========================================================
+        10. Attribute Selector
+    ===========================================================*/
+
+    /*
+    Select elements with attributes.
+    */
+
+    input[type="text"]{
+        border:2px solid blue;
+    }
+
+    input[type="password"]{
+        border:2px solid red;
+    }
+
+
+    /*===========================================================
+        11. Pseudo Class (:)
+    ===========================================================*/
+
+    /*
+    Targets element STATES.
+    */
+
+    button:hover{
+        background:black;
+        color:white;
+    }
+
+    input:focus{
+        border:3px solid blue;
+    }
+
+    a:visited{
+        color:purple;
+    }
+
+    a:active{
+        color:red;
+    }
+
+    li:first-child{
+        color:red;
+    }
+
+    li:last-child{
+        color:blue;
+    }
+
+    li:nth-child(3){
+        color:green;
+    }
+
+    li:nth-child(even){
+        background:lightgray;
+    }
+
+    li:nth-child(odd){
+        background:white;
+    }
+
+
+    /*===========================================================
+        12. Pseudo Element (::)
+    ===========================================================*/
+
+    /*
+    Styles PART of an element.
+    */
+
+    p::first-letter{
+        font-size:40px;
+    }
+
+    p::first-line{
+        color:red;
+    }
+
+    p::selection{
+        background:black;
+        color:white;
+    }
+
+    h1::before{
+        content:"🔥 ";
+    }
+
+    h1::after{
+        content:" 🚀";
+    }
+
+
+    /*===========================================================
+        13. Multiple Classes
+    ===========================================================*/
+
+    /*
+    Element having BOTH classes.
+    */
+
+    .box.active{
+        background:green;
+    }
+
+
+    /*===========================================================
+        14. NOT Selector
+    ===========================================================*/
+
+    /*
+    Select everything EXCEPT...
+    */
+
+    p:not(.important){
+        color:gray;
+    }
+
+
+    /*===========================================================
+        15. Empty Selector
+    ===========================================================*/
+
+    /*
+    Select empty elements.
+    */
+
+    div:empty{
+        background:red;
+    }
+
+
+    /*===========================================================
+        16. Checked Selector
+    ===========================================================*/
+
+    input:checked{
+        accent-color:green;
+    }
+
+
+    /*===========================================================
+        17. Disabled Selector
+    ===========================================================*/
+
+    input:disabled{
+        background:gray;
+    }
+
+
+    /*===========================================================
+        18. Enabled Selector
+    ===========================================================*/
+
+    input:enabled{
+        border:2px solid green;
+    }
+
+    </style>
+</head>
+
+<body>
+
+<h1 id="title">Heading</h1>
+
+<h2>Sub Heading</h2>
+
+<p>Paragraph</p>
+
+<p class="important">Important Paragraph</p>
+
+<div class="box">
+    Box
+</div>
+
+<div class="box active">
+    Active Box
+</div>
+
+<div class="container">
+
+    <p>Direct Child</p>
+
+    <div>
+        <p>Nested Child</p>
+    </div>
+
+</div>
+
+<input type="text">
+
+<input type="password">
+
+<input type="checkbox">
+
+<input type="text" disabled>
+
+<button>Hover Me</button>
+
+<a href="#">Google</a>
+
+<ul>
+
+    <li>Apple</li>
+
+    <li>Banana</li>
+
+    <li>Mango</li>
+
+    <li>Orange</li>
+
+    <li>Grapes</li>
+
+</ul>
+
+</body>
+</html>

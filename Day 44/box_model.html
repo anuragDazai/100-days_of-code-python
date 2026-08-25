@@ -1,0 +1,370 @@
+<!--
+====================================================
+CSS BOX MODEL - QUICK REVISION NOTES
+====================================================
+
+📦 What is the Box Model?
+Every HTML element is treated as a rectangular box.
+
+The Box Model consists of:
+
+        Margin
+    +----------------+
+    |    Border      |
+    | +------------+ |
+    | |  Padding   | |
+    | | +--------+ | |
+    | | |Content | | |
+    | | +--------+ | |
+    | +------------+ |
+    +----------------+
+
+Content → Actual element
+Padding → Space inside the border
+Border → Outline around the element
+Margin → Space outside the border
+
+====================================================
+1. Width & Height
+====================================================
+
+• Controls the size of the CONTENT only.
+• Does NOT include padding, border or margin.
+
+Example:
+width: 300px;
+height: 200px;
+
+Can use:
+✔ px
+✔ %
+✔ rem
+✔ vw/vh
+
+====================================================
+2. Border
+====================================================
+
+Syntax:
+
+border: thickness style color;
+
+Example:
+
+border: 10px solid black;
+
+Values:
+• Thickness → px
+• Style → solid, dashed, dotted...
+• Color → red, #000, rgb(), etc.
+
+Border grows OUTSIDE the content.
+
+----------------------------------------------------
+
+Individual Borders
+
+border-top
+border-right
+border-bottom
+border-left
+
+Example:
+
+border-top: 0;
+
+Removes only the top border.
+
+====================================================
+3. Border Width Shorthand
+====================================================
+
+Clockwise order:
+
+Top
+Right
+Bottom
+Left
+
+border-width:
+10px 20px 30px 40px;
+
+Meaning:
+
+Top    → 10
+Right  → 20
+Bottom → 30
+Left   → 40
+
+-----------------------------------
+
+2 values
+
+border-width:
+10px 20px;
+
+Means:
+
+Top & Bottom = 10px
+Left & Right = 20px
+
+-----------------------------------
+
+1 value
+
+border-width:
+10px;
+
+Applies to ALL sides.
+
+====================================================
+4. Padding
+====================================================
+
+Padding is INSIDE the border.
+
+Content ← Padding ← Border
+
+Makes space between content and border.
+
+Example:
+
+padding: 20px;
+
+Useful for:
+✔ Buttons
+✔ Cards
+✔ Containers
+
+Clockwise shorthand:
+
+padding:
+10px 20px 30px 40px;
+
+====================================================
+5. Margin
+====================================================
+
+Margin is OUTSIDE the border.
+
+Border ← Margin ← Other Elements
+
+Used to create spacing between elements.
+
+Example:
+
+margin: 20px;
+
+Clockwise shorthand:
+
+margin:
+10px 20px 30px 40px;
+
+====================================================
+6. Margin vs Padding
+====================================================
+
+Padding
+---------
+• Inside border
+• Increases internal spacing
+• Background color extends into padding
+
+Margin
+---------
+• Outside border
+• Creates space between elements
+• Background does NOT extend into margin
+
+Easy Memory Trick:
+
+Padding = Pushes content inward
+Margin = Pushes elements apart
+
+====================================================
+7. Multiple Value Rule
+====================================================
+
+Applies to:
+
+✔ margin
+✔ padding
+✔ border-width
+
+Order:
+
+Top
+Right
+Bottom
+Left
+
+Clockwise.
+
+====================================================
+8. div Element
+====================================================
+
+<div>
+
+• Invisible container
+• Groups elements together
+• Used for layout & styling
+• No visual appearance unless CSS is applied
+
+Example:
+
+<div>
+    <h1>Title</h1>
+    <p>Paragraph</p>
+</div>
+
+====================================================
+9. Pesticide Extension
+====================================================
+
+Chrome Extension
+
+Purpose:
+✔ Visualize invisible divs
+✔ Debug layouts
+✔ See element boundaries
+
+Useful when:
+• Learning CSS
+• Debugging layouts
+
+====================================================
+10. Box Model Formula
+====================================================
+
+Actual Size
+
+Width
+
++
+
+Left Padding
+
++
+
+Right Padding
+
++
+
+Left Border
+
++
+
+Right Border
+
++
+
+Left Margin
+
++
+
+Right Margin
+
+Example:
+
+width:200px
+padding:20px
+border:10px
+margin:30px
+
+Total Width
+
+= 200
++20+20
++10+10
++30+30
+
+= 320px
+
+====================================================
+11. Common Mistakes
+====================================================
+
+❌ Confusing padding with margin
+
+❌ Forgetting border adds size
+
+❌ Wrong shorthand order
+
+❌ Forgetting default margins on <p> and headings
+
+====================================================
+12. Practical Example
+====================================================
+
+HTML
+
+<div class="card">
+    <h2>Hello World</h2>
+    <p>Learning the CSS Box Model!</p>
+</div>
+
+CSS
+
+.card{
+    width:300px;
+    height:200px;
+
+    padding:20px;
+
+    border:5px solid black;
+
+    margin:40px;
+
+    background:#f2f2f2;
+}
+
+Visual
+
+Margin
+────────────────────────────
+
+Border
+████████████████████████
+
+Padding
+░░░░░░░░░░░░░░░░░░░░░░
+
+Content
+Hello World
+
+====================================================
+13. Quick Revision
+====================================================
+
+Width/Height → Size of content
+
+Padding → Space INSIDE
+
+Border → Outline
+
+Margin → Space OUTSIDE
+
+div → Invisible container
+
+Clockwise Order:
+Top → Right → Bottom → Left
+
+====================================================
+⭐ Golden Nuggets
+====================================================
+
+✔ Every HTML element is a box.
+
+✔ Width & Height affect only the content.
+
+✔ Padding = Inside.
+
+✔ Margin = Outside.
+
+✔ Border surrounds padding and content.
+
+✔ Learn the Box Model first—it is the foundation of CSS layouts.
+
+====================================================
+-->

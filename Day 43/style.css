@@ -1,0 +1,28 @@
+p {
+    color: #0400ff;
+    line-height: 5;
+    font-size: 20px;
+}
+h2{
+    font-weight: bold;
+}
+img{
+    height: 200px;
+    width: 200px;
+    
+}
+#red{
+    color: red;
+}
+#blue{
+    color: blue;
+}
+#yellow{
+    color: yellow;
+}
+#orange{
+    color: orange;
+}
+#green{
+    color: green;
+}

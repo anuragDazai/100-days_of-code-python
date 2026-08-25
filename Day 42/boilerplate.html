@@ -1,0 +1,554 @@
+<!--
+===========================================================
+LECTURE NOTES - HTML BOILERPLATE
+===========================================================
+
+WHAT IS AN HTML BOILERPLATE?
+----------------------------
+- Boilerplate means the basic template or skeleton of every HTML document.
+- Every HTML page begins with this structure.
+- It tells the browser how to understand and display your webpage.
+- Think of it like:
+    Letter
+    ------
+    Address
+    Greeting
+    Body
+    Signature
+
+    HTML
+    ----
+    DOCTYPE
+    HTML
+    HEAD
+    BODY
+
+Without this structure, browsers may not properly interpret your webpage.
+
+===========================================================
+COMPLETE HTML BOILERPLATE
+===========================================================
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Website</title>
+</head>
+
+<body>
+
+</body>
+
+</html>
+
+===========================================================
+LINE BY LINE EXPLANATION
+===========================================================
+
+1. <!DOCTYPE html>
+
+Purpose:
+- Tells the browser this document uses HTML5.
+- Must be the FIRST line of every HTML document.
+- It is NOT an HTML tag.
+- It is simply an instruction for browsers.
+
+Syntax:
+
+<!DOCTYPE html>
+
+Without it:
+- Browser may enter "Quirks Mode"
+- Website may render incorrectly.
+
+===========================================================
+
+2. <html>
+
+Purpose:
+- Root element.
+- Every HTML element goes inside it.
+
+Example:
+
+<html>
+
+Everything lives here.
+
+</html>
+
+Closing tag:
+
+</html>
+
+===========================================================
+
+3. lang Attribute
+
+Example:
+
+<html lang="en">
+
+Purpose:
+- Specifies the language of the webpage.
+- Helps:
+    ✔ Search Engines
+    ✔ Screen Readers
+    ✔ Accessibility
+    ✔ Pronunciation
+
+Examples:
+
+en = English
+fr = French
+hi = Hindi
+ja = Japanese
+
+===========================================================
+
+4. HEAD ELEMENT
+
+<head>
+
+Contains information ABOUT the webpage.
+
+NOT visible to users.
+
+Stores:
+- Title
+- Meta Tags
+- CSS Links
+- JavaScript Links
+- Icons
+- Fonts
+
+Everything inside head helps the browser.
+
+===========================================================
+
+5. META CHARSET
+
+<meta charset="UTF-8">
+
+Purpose:
+- Defines character encoding.
+
+UTF-8 supports:
+
+✔ English
+✔ Hindi
+✔ Chinese
+✔ Emojis 😀
+✔ Mathematical symbols
+✔ Currency symbols
+
+Without UTF-8:
+Some symbols may display incorrectly.
+
+===========================================================
+
+6. TITLE TAG
+
+<title>My Website</title>
+
+Purpose:
+- Appears on browser tab.
+- Used in bookmarks.
+- Appears in search engine results.
+
+Example:
+
+Browser Tab:
+
+My Website
+
+===========================================================
+
+7. BODY ELEMENT
+
+<body>
+
+Contains EVERYTHING visible on webpage.
+
+Examples:
+
+Headings
+Paragraphs
+Buttons
+Images
+Videos
+Links
+Forms
+Tables
+Lists
+
+Anything users can see belongs inside BODY.
+
+Closing tag:
+
+</body>
+
+===========================================================
+HTML STRUCTURE
+===========================================================
+
+HTML
+
+│
+
+├── HEAD
+│
+├── META
+│
+├── TITLE
+│
+└── BODY
+    │
+    ├── H1
+    ├── P
+    ├── IMG
+    ├── A
+    ├── DIV
+    └── etc.
+
+===========================================================
+NESTING
+===========================================================
+
+Nesting means placing one HTML element inside another.
+
+Correct:
+
+<html>
+
+    <body>
+
+        <h1>Hello</h1>
+
+    </body>
+
+</html>
+
+Notice:
+
+HTML contains BODY
+
+BODY contains H1
+
+This is called nesting.
+
+===========================================================
+HAMBURGER ANALOGY
+===========================================================
+
+Instructor compares HTML to a hamburger.
+
+Top Bun
+--------
+<html>
+
+Tomato
+-------
+<body>
+
+Meat
+-----
+Content
+
+Tomato
+-------
+</body>
+
+Bottom Bun
+-----------
+</html>
+
+Everything is sandwiched together.
+
+===========================================================
+INDENTATION
+===========================================================
+
+Indentation means moving nested code inward.
+
+Correct:
+
+<html>
+
+    <body>
+
+        <h1>Hello</h1>
+
+    </body>
+
+</html>
+
+Wrong:
+
+<html>
+<body>
+<h1>Hello</h1>
+</body>
+</html>
+
+Indentation:
+
+✔ Improves readability
+✔ Shows nesting
+✔ Makes debugging easier
+
+Most developers use:
+- 2 spaces
+OR
+- 4 spaces
+
+Consistency is more important than the number of spaces.
+
+===========================================================
+HTML BOILERPLATE SHORTCUT (VS CODE)
+===========================================================
+
+Instead of typing everything:
+
+Type:
+
+!
+
+Then press:
+
+Enter
+
+VS Code automatically generates:
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Document</title>
+
+</head>
+
+<body>
+
+</body>
+
+</html>
+
+This only works if the file extension is:
+
+.html
+
+===========================================================
+EXTRA META TAGS
+===========================================================
+
+1.
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+Purpose:
+Makes website responsive on different screen sizes.
+
+Without it:
+Mobile websites may look zoomed out or improperly scaled.
+
+===========================================================
+
+2.
+
+<meta http-equiv="X-UA-Compatible"
+content="IE=edge">
+
+Purpose:
+Old compatibility for Internet Explorer.
+
+Nowadays:
+Mostly unnecessary because Internet Explorer is deprecated.
+
+Many developers remove this line.
+
+===========================================================
+WHAT BELONGS IN HEAD?
+===========================================================
+
+Visible?
+
+NO
+
+Contains:
+
+✔ Title
+✔ Meta Tags
+✔ CSS
+✔ JavaScript
+✔ Fonts
+✔ Icons
+
+===========================================================
+WHAT BELONGS IN BODY?
+===========================================================
+
+Visible?
+
+YES
+
+Contains:
+
+✔ Headings
+✔ Paragraphs
+✔ Images
+✔ Videos
+✔ Buttons
+✔ Forms
+✔ Lists
+✔ Tables
+✔ Links
+
+===========================================================
+IMPORTANT TERMS
+===========================================================
+
+Boilerplate
+-----------
+Basic HTML template.
+
+DOCTYPE
+--------
+Declares HTML5 document.
+
+Root Element
+------------
+<html>
+
+Attribute
+---------
+Extra information inside a tag.
+
+Example:
+
+<html lang="en">
+
+lang is attribute
+en is value
+
+Meta Tag
+--------
+Provides metadata to browser.
+
+Character Encoding
+------------------
+Defines how characters are displayed.
+
+UTF-8
+-----
+Universal character encoding.
+
+Title
+-----
+Browser tab name.
+
+Nesting
+-------
+Elements inside elements.
+
+Indentation
+-----------
+Proper spacing for readability.
+
+===========================================================
+BEST PRACTICES
+===========================================================
+
+✔ Always begin with <!DOCTYPE html>
+
+✔ Use <html lang="en">
+
+✔ Always include UTF-8
+
+✔ Always give page a title
+
+✔ Keep all visible content inside BODY
+
+✔ Indent nested elements properly
+
+✔ Use VS Code "!" shortcut
+
+✔ Name file with .html extension
+
+✔ Keep code clean and organized
+
+===========================================================
+MEMORY CHECK
+===========================================================
+
+Q1. What is the first line of every HTML file?
+Answer:
+<!DOCTYPE html>
+
+-----------------------------------------------
+
+Q2. Which tag is the root element?
+Answer:
+<html>
+
+-----------------------------------------------
+
+Q3. Which section is NOT visible to users?
+Answer:
+<head>
+
+-----------------------------------------------
+
+Q4. Which section contains webpage content?
+Answer:
+<body>
+
+-----------------------------------------------
+
+Q5. Why is UTF-8 used?
+Answer:
+To correctly display characters, symbols, and emojis.
+
+-----------------------------------------------
+
+Q6. Which tag changes the browser tab text?
+Answer:
+<title>
+
+-----------------------------------------------
+
+Q7. What does lang="en" mean?
+Answer:
+The webpage language is English.
+
+-----------------------------------------------
+
+Q8. What is nesting?
+Answer:
+Placing one HTML element inside another.
+
+-----------------------------------------------
+
+Q9. Why is indentation important?
+Answer:
+To improve readability and clearly show nested elements.
+
+-----------------------------------------------
+
+Q10. What shortcut creates the HTML boilerplate in VS Code?
+Answer:
+Type "!" and press Enter.
+
+===========================================================
+END OF NOTES
+===========================================================

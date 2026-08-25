@@ -1,0 +1,22 @@
+<!-- inline css means that the css would be written directly within the HTML elements using the style attribute. This allows for quick styling of individual elements without needing to create a separate CSS file or use a <style> block in the head of the document. However, it is generally not recommended for larger projects as it can lead to cluttered code and make maintenance more difficult. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <style>
+        div {
+            color: red;
+            text-align: center;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css"> <!-- this is the outbound external css where we have created a separate file and then linked it to the html file using the link tag in the head section of the html file, this is the most preferred way of adding css to a website as it keeps the code clean and organized, and we can add multiple stylesheets if needed -->
+</head>
+<body>
+    <h1 style="color: blue; text-align: center;">Using inline CSS to turn text blue</h1>
+    <div>so this is internal css where we specify the tag in the style portion of the header and then apply the styles in the tag portion, here div is the seclector seclected element and therefore applied</div>
+    <p>So this is the external CSS being applied</p>
+</body>
+</html>

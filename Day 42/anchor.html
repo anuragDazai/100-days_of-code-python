@@ -1,0 +1,46 @@
+<!--
+Lecture: Anchor Elements
+
+- The anchor element (<a>) is used to create hyperlinks.
+- Structure:
+    - Opening tag: <a>
+    - Closing tag: </a>
+- The 'href' attribute is crucial for the anchor element to function as a link. 
+    - Specifies the URL the link points to.
+    - Without 'href', the anchor will not be clickable.
+
+- When 'href' is added:
+    - The link appears in blue with an underline, indicating it is clickable.
+
+- Global attributes can be applied to anchor elements, such as:
+    - 'draggable' attribute (set to true allows dragging the link).
+
+- Exercise:
+    - Create a website listing top five favorite websites.
+    - Use ordered lists (<ol>) and anchor elements (<a>).
+    - Correctly nest anchor tags within list elements.
+    - Utilize 'href' to link each anchor to the chosen websites.
+
+- Challenge:
+    - Modify the 'start' attribute of the ordered list to begin numbering from a specific value.
+
+Overview: This session covers anchor elements, their attributes, and applications in web development.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ol start="6">
+        <li>
+            <a href="https://www.google.com" draggable="false">Google Website</a>
+        </li>
+        <li>
+            <a href="https://www.youtube.com" draggable="false">Youtube Website</a>
+        </li>    
+    </ol>
+</body>
+</html>

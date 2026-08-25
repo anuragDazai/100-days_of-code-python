@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonts</title>
+    <style>
+        p{
+            font-size: 50px; /* this is a font size of 16 pixels which we apply to the font itself. 1px = 1/96 of an inch and 1pt = 1/72 of an inch (pt means point) and 1em = the font size of the parent element, it is relative size depents on the size of the parent. and 1rem = the font size of the root element, and root element is the html element */
+        }
+        *{
+            font-family: cursive, Helvetica, sans-serif; /*This is a method to add different fonts to your webpage and it's a list of all the fonts that'll switch if one is not available. The first font is the preferred font, if it's not available it'll switch to the next one and so on. */
+        }
+
+        #pixel {
+        font-size: 20px;
+        text-align: center; /* This is a method to center the text in the middle of the page. */
+        }
+
+        #point {
+        font-size: 20pt;
+        }
+
+        #em {
+        font-size: 1em;
+        }
+
+        #rem {
+        font-size: 1rem;
+        }
+
+        footer {
+        font-size: 12pt;
+        }
+
+        html {
+        font-size: xx-large;
+        }
+
+    </style>
+</head>
+<body>
+    <p>This is a paragraph with some text.</p>
+    <p id="pixel">1 Pixel is 1/96 of an Inch</p>
+    <p id="point">1 Point is 1/72 of an Inch</p>
+    <p id="em">1em is 100% the size of the parent element</p>
+    <p id="rem">1rem is 100% the size of the root element</p>
+
+
+</body>
+</body>
+</html>
