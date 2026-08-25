@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.vscode
+chrome_profile
+Day 49/Day_49_profile
