@@ -17,7 +17,7 @@ def delay_decorator(function):
 
 
 # 2. Applying the Decorator using the @ syntax
-@delay_decorator
+@delay_decorator # same as writing: say_hello = delay_decorator(say_hello)
 def say_hello():
     print("Hello")
 
