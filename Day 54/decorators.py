@@ -12,7 +12,7 @@ def delay_decorator(function):
         time.sleep(2)
         # Call the original function passed in as an argument
         function()
-    # Return the wrapper function (without parentheses)
+    # Return the wrapper function (without parentheses)a
     return wrapper_function
 
 
@@ -59,3 +59,17 @@ say_greeting()  # Prints "How are you?" immediately (not decorated)
 def home():
     return "Hello"
 # Flask uses a decorator to register the URL path "/" with your home function, so whenever someone visits that web address, Flask knows to run that specific function.
+
+
+
+def italic(func):
+    def wrapper(*args):
+        print("I am inside the wrapper function")
+        return func(*args)
+    return wrapper
+
+def hello(num):
+    print(f"bye! {num}")
+
+hello = italic(hello)
+hello(12) # once the whole function is evaluated using the wrapper function and new functionality is added and then we pass the arguments of the original function and call that function inside the wrapper function and return the result of that function.
