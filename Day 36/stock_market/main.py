@@ -1,3 +1,4 @@
+import os
 import requests
 import requests_cache as rc
 from email.mime.multipart import MIMEMultipart
@@ -116,11 +117,11 @@ if __name__ == "__main__":
     # 1. Structural Global Constants
     TARGET_STOCK = "TSLA"
     COMPANY_NAME = "Tesla"
-    ALPHA_VANTAGE_KEY = "G061020SA6K2ZXON"
-    NEWS_API_TOKEN = "4c5bf739ff3f47ab98b0394ce9f29878"
-    GMAIL_APP_PASS = "hchc yotn hvoa vpfx"
-    SENDER_ACCOUNT = "tpurpous@gmail.com"
-    RECEIVER_ACCOUNT = "dangerbhii@gmail.com"
+    ALPHA_VANTAGE_KEY = os.environ["ALPHA_VANTAGE_API_KEY"]
+    NEWS_API_TOKEN = os.environ["NEWS_API_KEY"]
+    GMAIL_APP_PASS = os.environ["SMTP_APP_PASSWORD"]
+    SENDER_ACCOUNT = os.environ["SMTP_EMAIL"]
+    RECEIVER_ACCOUNT = os.environ["SMTP_RECIPIENT"]
 
     # 2. Instantiate OOP System Architecture Classes
     tracker = StockTracker(symbol=TARGET_STOCK, api_key=ALPHA_VANTAGE_KEY)

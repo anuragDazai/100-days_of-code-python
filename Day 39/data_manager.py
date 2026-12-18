@@ -1,10 +1,11 @@
+import os
 import requests
 
 class DataManager:
     def __init__(self):
-        self.endpoint = "https://api.sheety.co/3e40b394f525b134b9e48068dd5a9b11/flightDreams/headers"
+        self.endpoint = os.environ["FLIGHT_TRACKER_SHEETY_ENDPOINT"]
         self.authorization = {
-            "Authorization": "Bearer horhorheheohoheorhehsuhdfsjdjhafniucbfhsadnafbds"
+            "Authorization": f"Bearer {os.environ['SHEETY_BEARER_TOKEN']}"
         }
 
     def get_destination_data(self):

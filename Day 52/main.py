@@ -5,9 +5,10 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.common.exceptions import ElementClickInterceptedException
 from selenium.webdriver.support import expected_conditions as EC
 import time
+import os
 
-USERNAME = "dangerbhii@gmail.com"       
-PASSWORD = "VgYcCSU9ed0ovIOt"   
+USERNAME = os.environ["INSTAGRAM_USERNAME"]
+PASSWORD = os.environ["INSTAGRAM_PASSWORD"]
 BASE_URL = "https://app.100daysofpython.dev/services/share-a-naan"   
 LOGIN_URL = f"{BASE_URL}/login"
 SIMILAR_ACCOUNT = "chefsteps"

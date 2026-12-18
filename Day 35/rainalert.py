@@ -1,10 +1,10 @@
+import os
 import requests
 
 
-
-MY_LATITUDE = 23.806929
-MY_LONGITUDE = 86.747727
-MY_API_KEY = "728f6596b5b64d0083091938262305"
+MY_LATITUDE = float(os.environ["WEATHER_LATITUDE"])
+MY_LONGITUDE = float(os.environ["WEATHER_LONGITUDE"])
+MY_API_KEY = os.environ["WEATHER_API_KEY"]
 
 url = "http://api.weatherapi.com/v1/forecast.json "
 parameters = {

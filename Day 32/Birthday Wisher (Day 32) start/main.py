@@ -27,6 +27,7 @@
 import datetime as dt
 import smtplib
 import random
+import os
 import pandas as pd
 
 
@@ -137,7 +138,7 @@ class Checker:
             email (str): The recipient's email address
         """
         # Sender's email address (the account sending the birthday greetings)
-        from_email = "tpurpous@gmail.com"
+        from_email = os.environ["SMTP_EMAIL"]
         
         # App password for authentication with Gmail
         # ⚠️ SECURITY WARNING: This should be stored in an environment variable!
@@ -148,7 +149,7 @@ class Checker:
         #   3. Go to Security -> App Passwords
         #   4. Select Mail and Windows Computer
         #   5. Copy the generated 16-character password
-        password = "hchc yotn hvoa vpfx"
+        password = os.environ["SMTP_APP_PASSWORD"]
 
         # Establish a connection to Gmail's SMTP server
         # SMTP (Simple Mail Transfer Protocol) is the standard for sending emails

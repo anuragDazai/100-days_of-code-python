@@ -1,10 +1,8 @@
 # Import the required libraries
 import pandas as pd  # Used for reading the text file and handling data
 import datetime as dt  # Used to check the current day of the week
+import os
 import smtplib  # Used to establish a connection with the SMTP email server
-
-# Define the recipient's email address
-EMAIL = "dangerbhii@gmail.com"
 
 
 class getQuote: 
@@ -32,12 +30,10 @@ class sendQuote:
     """
     def __init__(self, message, head):
         # Define the sender's email credentials and recipient's address
-        self.from_email = "tpurpous@gmail.com"
-        self.to_email = EMAIL
+        self.from_email = os.environ["SMTP_EMAIL"]
+        self.to_email = os.environ["SMTP_RECIPIENT"]
         
-        # App password used for authenticating with Gmail's SMTP server securely.
-        # WARNING: Usually, it's safer to store this in environment variables (.env).
-        self.password = "hchc yotn hvoa vpfx"
+        self.password = os.environ["SMTP_APP_PASSWORD"]
         
         # Store the email subject and body content
         self.message = message 

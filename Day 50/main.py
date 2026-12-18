@@ -4,12 +4,13 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 import time
 from selenium.common.exceptions import ElementClickInterceptedException, NoSuchElementException
+import os
 
 
 # Initial login cred and URL
-EMAIL = "Dazai@test.com"
-PASSWORD = "dazai@1234"
-URL = "https://app.100daysofpython.dev/services/tindog/u/WciteFhMmi8m0RDhpqT4B8H0mSCdtYAH"
+EMAIL = os.environ["TINDOG_EMAIL"]
+PASSWORD = os.environ["TINDOG_PASSWORD"]
+URL = os.environ["TINDOG_URL"]
 
 
 # Chrome options and chrome appilcation initilization

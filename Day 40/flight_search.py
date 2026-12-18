@@ -1,5 +1,6 @@
 from flight_data import FlightData
 from dateutil.relativedelta import relativedelta
+import os
 import requests
 import datetime
 import requests_cache
@@ -8,7 +9,7 @@ import requests_cache
 
 class FlightSearch:
     def __init__(self, flight_data):
-        self.api_key = "713e14af8a6f05b243b04c1eccacbcffb7840f5fbed2844e4bd5013e1af9d6a9"
+        self.api_key = os.environ["SERPAPI_API_KEY"]
         self.end_point = "https://serpapi.com/search?engine=google"
         self.flight_data = flight_data
         self.all_structured_flights = []

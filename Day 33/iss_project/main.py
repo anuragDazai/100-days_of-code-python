@@ -1,9 +1,10 @@
 import requests
 from datetime import datetime
+import os
 import smtplib 
 
-MY_EMAIL = "tpurpous@gmail.com"
-MY_PASSWORD = "hchc yotn hvoa vpfx"
+MY_EMAIL = os.environ["SMTP_EMAIL"]
+MY_PASSWORD = os.environ["SMTP_APP_PASSWORD"]
 MY_LAT = 51.507351 # Your latitude
 MY_LONG = -0.127758 # Your longitude
 
@@ -38,7 +39,7 @@ if iss_latitude - 5 <= MY_LAT <= iss_latitude + 5 and iss_longitude - 5 <= MY_LO
         connection.login(MY_EMAIL, MY_PASSWORD)
         connection.sendmail(
             from_addr=MY_EMAIL,
-            to_addrs="dangerbhii@gmail.com",
+            to_addrs=os.environ["SMTP_RECIPIENT"],
             msg="Subject:Look Up👆\n\nThe ISS is above you in the sky."
         )
 else:
@@ -47,7 +48,7 @@ else:
         connection.login(MY_EMAIL, MY_PASSWORD)
         connection.sendmail(
             from_addr=MY_EMAIL,
-            to_addrs="dangerbhii@gmail.com",
+            to_addrs=os.environ["SMTP_RECIPIENT"],
            msg="Sorry but the ISS is not above you in the sky right now."
         )
 

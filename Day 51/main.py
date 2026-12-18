@@ -5,10 +5,11 @@ from selenium.webdriver.support import expected_conditions as EC
 import time
 from selenium.common.exceptions import ElementClickInterceptedException, NoSuchElementException
 from selenium.webdriver.common.keys import Keys
+import os
 
 # Initial login cred and URL
-EMAIL = "dangerbhii@gmail.com"
-PASSWORD = "3UEYaepvgSuotNG_"
+EMAIL = os.environ["Y_ACCOUNT_EMAIL"]
+PASSWORD = os.environ["Y_ACCOUNT_PASSWORD"]
 URL = "https://app.100daysofpython.dev/services/y"
 PROMISED_DOWN = 150
 PROMISED_UP = 10

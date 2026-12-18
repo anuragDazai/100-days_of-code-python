@@ -8,8 +8,8 @@ from selenium.common.exceptions import TimeoutException, NoSuchElementException
 from datetime import datetime, timedelta
 
 URL = "https://appbrewery.github.io/gym/"
-EMAIL = "Dazai@test.com"
-PASSWORD = "dazai@1234"
+EMAIL = os.environ["GYM_EMAIL"]
+PASSWORD = os.environ["GYM_PASSWORD"]
 
 metrics = {
     "classes_booked": 0,

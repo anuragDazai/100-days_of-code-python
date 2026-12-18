@@ -1,9 +1,10 @@
+import os
 import requests
 import datetime
 
-API_KEY = "nix_live_nvtRIxprBSoJefOPmoygP6k62KBKqGiL"
-APP_ID = "app_23d09688b95d4a8899fe6cae"
-sheety_endpoint = "https://api.sheety.co/3e40b394f525b134b9e48068dd5a9b11/workoutDetails/workouts"
+API_KEY = os.environ["NUTRITIONIX_API_KEY"]
+APP_ID = os.environ["NUTRITIONIX_APP_ID"]
+sheety_endpoint = os.environ["SHEETY_WORKOUTS_ENDPOINT"]
 
 
 url = "https://app.100daysofpython.dev/v1/nutrition/natural/exercise"
@@ -19,10 +20,10 @@ headers = {
 
 body = {
     "query": user_input,
-    "weight_kg": 70,
-    "height_cm": 175,
-    "age": 30,
-    "gender": "male"
+    "weight_kg": float(os.environ["NUTRITIONIX_WEIGHT_KG"]),
+    "height_cm": float(os.environ["NUTRITIONIX_HEIGHT_CM"]),
+    "age": int(os.environ["NUTRITIONIX_AGE"]),
+    "gender": os.environ["NUTRITIONIX_GENDER"]
 }
 
 response = requests.post(url, json=body, headers=headers)
@@ -32,8 +33,8 @@ calories = data["exercises"][0]["nf_calories"]
 exercise = data["exercises"][0]["name"]
 duration = data["exercises"][0]["duration_min"]
 
-aurthorization = {
-    "Authorization": "Bearer jdifljaidlfklundihifha;neiyiyifhaishfudgugabrfgdjhabgf"
+authorization = {
+    "Authorization": f"Bearer {os.environ['SHEETY_BEARER_TOKEN']}"
 }
 sheety_body = {
     "workout": {
@@ -44,5 +45,5 @@ sheety_body = {
         "calories":calories
     }
 }
-sheety_response = requests.post(sheety_endpoint, json=sheety_body, headers=aurthorization)
+sheety_response = requests.post(sheety_endpoint, json=sheety_body, headers=authorization)
 print(sheety_response.text)

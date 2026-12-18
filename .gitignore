@@ -149,6 +149,8 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+!.env.example
 .envrc
 .venv
 env/
@@ -220,3 +222,5 @@ __marimo__/
 .vscode
 chrome_profile
 Day 49/Day_49_profile
+/Day 29/Data.txt
+/Day 30/data.json
